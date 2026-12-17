@@ -1,30 +1,27 @@
 <template>
-    <h2>Bem vindo ao Jujuh Jogos!!!</h2>
-    <p>Aqui você encontra um mundo cheio de aventuras, magias, assombros e muitos mais!</p>
-    <p>Acesse nossos jogos e loja de acessorios e cosplays</p>
-
-    <h2>Sugestões</h2>
+    
     <section class="sugestões">
+        <h2>Home</h2>
         <div>
-            <p>Colocar um sugestão de Promoção</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
     </section>
 </template>

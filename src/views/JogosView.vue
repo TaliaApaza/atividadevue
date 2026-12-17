@@ -1,26 +1,24 @@
 <template>
-    <h2>Jogos Disponives</h2>
+    
     <section class="sugestões">
+        <h2>Jogos Disponíveis</h2>
         <div>
-            <p>Colocar um sugestão de Promoção</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
         <div>
-            <p>Colocar promoções</p>
-        </div>
-        <div>
-            <p>Colocar promoções</p>
+            <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
         </div>
     </section>
 </template>
